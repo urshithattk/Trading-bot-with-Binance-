@@ -1,0 +1,27 @@
+2025-10-24 11:09:57,889 - trading_bot - INFO - Initialized bot with Binance Futures Testnet
+2025-10-24 11:09:58,101 - trading_bot - INFO - Time synchronized. Offset: -1996ms
+2025-10-24 11:09:58,103 - trading_bot - INFO - Request: GET https://testnet.binancefuture.com/fapi/v1/time
+2025-10-24 11:09:58,255 - trading_bot - INFO - Response Status: 200
+2025-10-24 11:09:58,257 - trading_bot - INFO - Server time: 1761284396264
+2025-10-24 11:09:58,258 - trading_bot - INFO - Request: GET https://testnet.binancefuture.com/fapi/v2/account
+2025-10-24 11:09:58,420 - trading_bot - INFO - Response Status: 200
+2025-10-24 11:09:58,430 - trading_bot - INFO - Successfully connected to Binance Futures API
+2025-10-24 11:09:58,430 - trading_bot - INFO - Account balance: 4998.91594150 USDT
+2025-10-24 11:09:58,431 - __main__ - INFO - Trading bot initialized successfully
+2025-10-24 11:09:58,477 - werkzeug - WARNING -  * Debugger is active!
+2025-10-24 11:09:58,494 - werkzeug - INFO -  * Debugger PIN: 105-148-011
+2025-10-24 11:10:23,181 - werkzeug - INFO - 127.0.0.1 - - [24/Oct/2025 11:10:23] "GET / HTTP/1.1" 200 -
+2025-10-24 11:10:24,943 - werkzeug - INFO - 127.0.0.1 - - [24/Oct/2025 11:10:24] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-10-24 11:10:38,969 - trading_bot - INFO - Fetching account balance...
+2025-10-24 11:10:38,969 - trading_bot - INFO - Request: GET https://testnet.binancefuture.com/fapi/v2/account
+2025-10-24 11:10:39,514 - trading_bot - INFO - Response Status: 200
+2025-10-24 11:10:39,540 - trading_bot - INFO - ============================================================
+2025-10-24 11:10:39,540 - trading_bot - INFO - ACCOUNT BALANCE:
+2025-10-24 11:10:39,540 - trading_bot - INFO - Total Wallet Balance: 4998.91594150 USDT
+2025-10-24 11:10:39,540 - trading_bot - INFO - Available Balance: 4747.24535665 USDT
+2025-10-24 11:10:39,540 - trading_bot - INFO - Total Unrealized Profit: 109.42976515 USDT
+2025-10-24 11:10:39,544 - trading_bot - INFO - ============================================================
+2025-10-24 11:10:39,545 - trading_bot - INFO - 
+OPEN POSITIONS:
+2025-10-24 11:10:39,547 - trading_bot - INFO -   BTCUSDT: 0.065 @ 109424.2651515
+2025-10-24 11:10:39,597 - werkzeug - INFO - 127.0.0.1 - - [24/Oct/2025 11:10:39] "GET /api/account/balance HTTP/1.1" 200 -

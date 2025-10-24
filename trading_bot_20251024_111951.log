@@ -1,0 +1,16 @@
+2025-10-24 11:19:51,195 - trading_bot - INFO - Initialized bot with Binance Futures Testnet
+2025-10-24 11:19:51,582 - trading_bot - INFO - Time synchronized. Offset: -2003ms
+2025-10-24 11:19:51,584 - trading_bot - INFO - Request: GET https://testnet.binancefuture.com/fapi/v1/time
+2025-10-24 11:19:51,832 - trading_bot - INFO - Response Status: 200
+2025-10-24 11:19:51,832 - trading_bot - INFO - Server time: 1761284989838
+2025-10-24 11:19:51,834 - trading_bot - INFO - Request: GET https://testnet.binancefuture.com/fapi/v2/account
+2025-10-24 11:19:52,154 - trading_bot - INFO - Response Status: 200
+2025-10-24 11:19:52,170 - trading_bot - INFO - Successfully connected to Binance Futures API
+2025-10-24 11:19:52,172 - trading_bot - INFO - Account balance: 4998.91594150 USDT
+2025-10-24 11:19:52,172 - __main__ - INFO - Trading bot initialized successfully
+2025-10-24 11:19:52,303 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.104:5000
+2025-10-24 11:19:52,303 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-10-24 11:19:52,339 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
